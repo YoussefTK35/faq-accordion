@@ -84,10 +84,6 @@ h1 {
   color: hsl(281, 85%, 50%);
 }
 
-.question:focus {
-  color: hsl(281, 85%, 50%);
-}
-
 .answer {
   display: none;
   margin-top: 1.5rem;
