@@ -16,6 +16,8 @@
     <title>Frontend Mentor | FAQ accordion</title>
 
     <link rel="stylesheet" href="style.css" />
+
+    <script src="main.js" defer></script>
   </head>
   <body>
     <img
@@ -36,7 +38,7 @@
       <ul class="questions-container-list">
         <li class="question-container">
           <div class="question-icon">
-            <p class="question" tabindex="0">
+            <p class="question" tabindex="0" role="button">
               What is Frontend Mentor, and how will it help me?
             </p>
             <img
@@ -44,7 +46,7 @@
               alt="click to expand/reduce"
             />
           </div>
-          <p class="answer" style="display: block">
+          <p class="answer">
             Frontend Mentor offers realistic coding challenges to help
             developers improve their frontend coding skills with projects in
             HTML, CSS, and JavaScript. It's suitable for all levels and ideal
@@ -54,7 +56,9 @@
 
         <li class="question-container">
           <div class="question-icon">
-            <p class="question" tabindex="0">Is Frontend Mentor free?</p>
+            <p class="question" tabindex="0" role="button">
+              Is Frontend Mentor free?
+            </p>
             <img
               src="/assets/images/icon-plus.svg"
               alt="click to expand/reduce"
@@ -69,7 +73,7 @@
 
         <li class="question-container">
           <div class="question-icon">
-            <p class="question" tabindex="0">
+            <p class="question" tabindex="0" role="button">
               Can I use Frontend Mentor projects in my portfolio?
             </p>
             <img
@@ -86,7 +90,7 @@
 
         <li class="question-container">
           <div class="question-icon">
-            <p class="question" tabindex="0">
+            <p class="question" tabindex="0" role="button">
               How can I get help if I'm stuck on a challenge?
             </p>
             <img
