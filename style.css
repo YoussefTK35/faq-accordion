@@ -76,6 +76,15 @@ h1 {
 .question {
   font-weight: 600;
   color: hsl(292, 42%, 14%);
+  cursor: pointer;
+}
+
+.question:hover {
+  color: hsl(281, 85%, 50%);
+}
+
+.question:focus {
+  color: hsl(281, 85%, 50%);
 }
 
 .answer {
